@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-09-16",
+  "addons": {
+    "rigify": {
+      "kind": "builtin",
+      "module": "rigify",
+      "version": "bundled",
+      "source": "https://developer.blender.org/docs/features/animation/rigify/",
+      "cost": "free"
+    },
+    "wiggle": {
+      "kind": "extension",
+      "module": "bl_ext.pipeline3d.wiggle_bones",
+      "version": "1.1.2",
+      "url": "https://github.com/Hans-xwh/wiggle-bones/releases/download/1.1.2/wiggle_bones-1.1.2.zip",
+      "sha256": "9f58389c7702d8a4d768fb0d8b53aebc441032363b9269c97bf5736d0561f8a0",
+      "cost": "free"
+    },
+    "mixamo": {
+      "kind": "legacy",
+      "module": "mixamo_rig",
+      "strip_prefix": "mixamo_rig/",
+      "version": "1.11.11",
+      "url": "https://www.substance3d.com/wp-content/uploads/2022/03/30377-artwork-mixamo_rig.zip",
+      "sha256": "145458ac61524442bcbb5b3f12e4ff99f502893f2c8ad7c7eaabcab9dcb811ad",
+      "cost": "free",
+      "compatibility": {
+        "blender": "5.2.2",
+        "status": "known_incompatible",
+        "reason": "bpy.app.version_char removed"
+      }
+    },
+    "rokoko": {
+      "kind": "legacy",
+      "module": "rokoko_studio_live",
+      "strip_prefix": "rokoko-studio-live-blender-1-4-3/",
+      "version": "1.4.3",
+      "url": "https://github.com/Rokoko/rokoko-studio-live-blender/archive/refs/tags/v1-4-3.zip",
+      "sha256": "ea55c8168e21f4687b5e8f290046ea709f0e776c0616e6226bcfdd606294a716",
+      "cost": "free-retargeting-only",
+      "compatibility": {
+        "blender": "5.2.2",
+        "status": "known_incompatible",
+        "reason": "Action.fcurves removed; retarget test fails"
+      }
+    },
+    "antlandscape": {
+      "kind": "extension",
+      "module": "bl_ext.pipeline3d.antlandscape",
+      "version": "0.2.0",
+      "url": "https://extensions.blender.org/download/sha256:230571bc14c50952f3af99b70fdb365cf0cee503382975dc38149407a5a4c8c0/add-on-antlandscape-v0.2.0.zip",
+      "sha256": "230571bc14c50952f3af99b70fdb365cf0cee503382975dc38149407a5a4c8c0",
+      "cost": "free"
+    },
+    "archimesh": {
+      "kind": "extension",
+      "module": "bl_ext.pipeline3d.archimesh",
+      "version": "1.2.5",
+      "url": "https://extensions.blender.org/download/sha256:44745a86dd472e296e06cd45c511e002a1105512a73009cb0018c87611d18d87/add-on-archimesh-v1.2.5.zip",
+      "sha256": "44745a86dd472e296e06cd45c511e002a1105512a73009cb0018c87611d18d87",
+      "cost": "free"
+    },
+    "sapling_tree_gen": {
+      "kind": "extension",
+      "module": "bl_ext.pipeline3d.sapling_tree_gen",
+      "version": "0.3.7",
+      "url": "https://extensions.blender.org/download/sha256:27a478262e1c86612a9c3daffe7f4dce2802f5bc2294033462e5adc6d9c0080f/add-on-sapling-tree-gen-v0.3.7.zip",
+      "sha256": "27a478262e1c86612a9c3daffe7f4dce2802f5bc2294033462e5adc6d9c0080f",
+      "cost": "free"
+    },
+    "blenderkit": {
+      "kind": "legacy",
+      "module": "blenderkit",
+      "version": "3.21.0.260628",
+      "url": "https://github.com/BlenderKit/Blendkit/releases/download/v3.21.0.260628/blenderkit-v3.21.0.260628.zip",
+      "sha256": "fbeee0f603b5ca23aeb493d7826051d0d47ec2dd28ce1469b1a0f3197d2e1e8c",
+      "cost": "free-library-only",
+      "strip_prefix": "blenderkit/"
+    },
+    "mcp": {
+      "kind": "extension",
+      "module": "bl_ext.pipeline3d.mcp",
+      "version": "1.0.3",
+      "url": "https://projects.blender.org/lab/blender_mcp/releases/download/v1.0.3/mcp-1.0.3.zip",
+      "sha256": "a7a9da816192502e5a0a202a396444e266b47d8fc4f74ad4698048bd43040707",
+      "cost": "free",
+      "strip_prefix": ""
+    },
+    "node_wrangler": {
+      "kind": "builtin",
+      "module": "node_wrangler",
+      "version": "bundled",
+      "cost": "free"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "3d-pipeline-kit",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Portables kostenloses Blender-Setup mit MCP, Add-ons, Asset-Verwaltung und geprüfter Renderpipeline.",
+  "author": {
+    "name": "Luport"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Luport 3D Pipeline",
+    "shortDescription": "Blender-Projekte einrichten und Animationen organisiert produzieren.",
+    "longDescription": "Projektisolierte Blender-Profile, gepinnte freie Add-ons, MCP-Prüfung, Quellenkatalog, Figurenimport, Rigging, Lookdev und versionierte Renderausgabe.",
+    "developerName": "Luport",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Installiere und konfiguriere Luport 3D Pipeline vollständig für dieses Projekt und prüfe die Einrichtung."
+  }
+}

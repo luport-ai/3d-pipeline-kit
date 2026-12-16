@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "path_base": "project-root",
+  "assets": [],
+  "entry_template": {
+    "id": null,
+    "type": null,
+    "source": null,
+    "provider": null,
+    "author": null,
+    "license": null,
+    "license_url": null,
+    "retrieved_at": null,
+    "files": [],
+    "prepared": [],
+    "dependencies": [],
+    "status": "candidate",
+    "animation": {
+      "rig_id": null,
+      "source_fps": null,
+      "duration_seconds": null,
+      "root_motion": null
+    },
+    "notes": null
+  }
+}

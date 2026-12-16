@@ -1,0 +1,25 @@
+# Local production data and installed profiles never belong to this source repository.
+/Assets/
+/Content/
+/3d-pipeline-kit/
+/.agents/
+/.codex/
+/work/
+/outputs/
+
+# Generated installer/release artifacts; build with scripts/package_framework.py.
+/bootstrap/3d-pipeline-install/assets/framework.zip
+/bootstrap/3d-pipeline-install/assets/framework.sha256
+
+# Python and editor caches.
+**/__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+
+# Local credentials/configuration and Blender intermediates.
+.env
+.env.*
+*.blend
+*.blend[0-9]
