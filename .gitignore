@@ -23,3 +23,7 @@
 .env.*
 *.blend
 *.blend[0-9]
+
+# Agent-Anweisungen nur lokal, nie in öffentliche Repos
+AGENTS.md
+CLAUDE.md
